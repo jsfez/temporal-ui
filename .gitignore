@@ -33,3 +33,9 @@ go.work.sum
 !.claude/skills/
 .sisyphus/*
 .omc
+
+# Storybook build output (Argos serves it locally, Chromatic builds its own)
+storybook-static
+
+# Argos screenshots, written by argos/stories.spec.ts
+/screenshots

@@ -118,6 +118,7 @@
     "zod": "^4.1.12"
   },
   "devDependencies": {
+    "@argos-ci/playwright": "^7.3.6",
     "@axe-core/playwright": "^4.10.1",
     "@babel/core": "^7.20.12",
     "@chromatic-com/storybook": "^3.2.6",
@@ -173,6 +174,7 @@
     "fast-glob": "^3.3.1",
     "globals": "^17.2.0",
     "helmet": "^8.1.0",
+    "http-server": "^14.1.1",
     "husky": "^8.0.3",
     "js-yaml": "^4.1.0",
     "jsdom": "^20.0.3",
