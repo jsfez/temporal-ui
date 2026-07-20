@@ -7,6 +7,7 @@
       'items-center',
       'justify-center',
       'border',
+      'rounded-full',
       'gap-2',
       'disabled:opacity-50',
       'disabled:cursor-not-allowed',
